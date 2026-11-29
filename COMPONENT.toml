@@ -1,0 +1,30 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-secureboot"
+kind = "cli_tool"
+version = "1.0.0"
+format = "source"
+id = "sigmaos-secureboot"
+license = "GPL-3.0-or-later"
+description = "Secure Boot enrolment and EFI binary signing for installed SigmaOS systems"
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["secureboot_management"]
+depends_on = ["sigmaos-tpm"]
+
+[maturity]
+status = "Stable"
+test_evidence = "bash -n clean; operates on installed systems with ESP + bootloader"
+next_milestone = "automatic shim enrollment flow"
+
+[capabilities]
+contract_version = "1.0.0"
+principles = ["DRY", "KISS", "SOLID"]
