@@ -22,3 +22,7 @@ bash -n sigmaos-secureboot
 - No hardcoded secrets — env vars or secret manager only.
 - Fail-fast errors; secure defaults. Never log or commit key material.
 - Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-secureboot-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
