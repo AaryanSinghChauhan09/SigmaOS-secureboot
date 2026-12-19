@@ -1,6 +1,6 @@
 ---
 name: sigmaos-secureboot-maintenance
-description: Maintain SigmaOS-secureboot (sigmaos): Secure Boot enrolment and EFI binary signing for installed SigmaOS systems
+description: "Maintain SigmaOS-secureboot (sigmaos): Secure Boot enrolment and EFI binary signing for installed SigmaOS systems"
 ---
 
 # SigmaOS-secureboot Maintenance & Parity Skill
