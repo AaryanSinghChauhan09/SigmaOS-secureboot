@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-secureboot
 - **Description:** Secure Boot enrolment and EFI binary signing for installed SigmaOS systems
-- **Implementation:** Shell tool(s): sigmaos-secureboot
+- **Implementation:** shell tool(s): `sigmaos-secureboot`
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
