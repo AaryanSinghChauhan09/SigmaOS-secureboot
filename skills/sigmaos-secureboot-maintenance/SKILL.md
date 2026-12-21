@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-secureboot` code, tests, manifests, o
 | **Category** | Utilities |
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Not declared in COMPONENT.toml |
 | **Provides** | "secureboot_management" |
 | **Depends on** | "sigmaos-tpm" |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Stable
+- **Test Evidence:** See STATUS.md §1
+- **Next Milestone:** See STATUS.md §1
+- **CI Workflows:** see .github/workflows/
+- **Git State:** `main` @ 05c8342; clean, pushed
 
 ## 3. Rules & Guidelines
 
