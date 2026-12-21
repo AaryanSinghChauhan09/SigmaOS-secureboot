@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-secureboot
 - **Description:** Secure Boot enrolment and EFI binary signing for installed SigmaOS systems
-- **Implementation:** shell tool(s): `sigmaos-secureboot`
+- **Implementation:** 2 shell script(s), ~119 LOC + shell tool(s): `sigmaos-secureboot`
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs(readme): convert wiki-style links to GitHub links; fix dead targets (2026-12-21)
+- **Last commit:** docs(skill): fill maintenance status from STATUS.md + README touch-ups (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
