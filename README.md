@@ -33,7 +33,7 @@ Part of the SigmaOS multi-repository component ecosystem.
 
 ## See Also
 
-- [[SigmaOS-tpm]] - TPM 2.0 utility
-- [[SigmaOS-luks]] - LUKS disk encryption
-- [[SigmaOS-bootctl]] - Bootloader management
-- [[SigmaOS-sec-audit]] - Security auditing
+- [SigmaOS-tpm](https://github.com/AaryanSinghChauhan09/SigmaOS-tpm) - TPM 2.0 utility
+- [SigmaOS-luks](https://github.com/AaryanSinghChauhan09/SigmaOS-luks) - LUKS disk encryption
+- [SigmaOS-bootctl](https://github.com/AaryanSinghChauhan09/SigmaOS-bootctl) - Bootloader management
+- [SigmaOS-sec-audit](https://github.com/AaryanSinghChauhan09/SigmaOS-sec-audit) - Security auditing
