@@ -4,7 +4,7 @@ Secure Boot enrolment and EFI binary signing for installed SigmaOS systems
 
 ## Overview
 
-`SigmaOS-secureboot` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-secureboot` — Secure Boot enrolment and EFI binary signing for installed SigmaOS systems. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
