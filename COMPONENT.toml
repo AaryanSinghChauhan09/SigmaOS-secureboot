@@ -18,8 +18,7 @@ docs = "github-wiki"
 
 [contract]
 provides = ["secureboot_management"]
-depends_on = ["sigmaos-tpm"]
-
+depends_on = ["SigmaOS-tpm"]
 [maturity]
 status = "Stable"
 test_evidence = "bash -n clean; operates on installed systems with ESP + bootloader"
