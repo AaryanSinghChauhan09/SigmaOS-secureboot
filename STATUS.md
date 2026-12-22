@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  secureboot_management
+- Provides:  `secureboot_management`
 - Depends on:  sigmaos-tpm
 - Interconnect hook: `tools-sigmaos.sh`
 
