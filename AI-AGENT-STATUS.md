@@ -21,7 +21,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** secureboot_management
-- **Depends on:** sigmaos-tpm
+- **Depends on:** SigmaOS-tpm
 
 ## What's next
 

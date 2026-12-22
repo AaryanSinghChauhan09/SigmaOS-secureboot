@@ -6,7 +6,7 @@
 - **Implementation:** shell tool(s): `sigmaos-secureboot`
 - **Tests:** `tests/` present
 - **Provides:** `secureboot_management`
-- **Depends on:** `sigmaos-tpm`
+- **Depends on:** `SigmaOS-tpm`
 
 ## Next milestone
 
@@ -56,3 +56,4 @@ rather than hand-editing._
 ## Depends on
 
 - [SigmaOS-tpm](https://github.com/AaryanSinghChauhan09/SigmaOS-tpm) — declared dependency
+
