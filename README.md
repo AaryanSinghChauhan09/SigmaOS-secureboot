@@ -56,4 +56,3 @@ rather than hand-editing._
 ## Depends on
 
 - [SigmaOS-tpm](https://github.com/AaryanSinghChauhan09/SigmaOS-tpm) — declared dependency
-
