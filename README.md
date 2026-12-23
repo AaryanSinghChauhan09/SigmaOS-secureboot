@@ -55,4 +55,4 @@ rather than hand-editing._
 
 ## Depends on
 
-- [SigmaOS-tpm](https://github.com/AaryanSinghChauhan09/SigmaOS-tpm) — declared dependency
+- [SigmaOS-tpm](https://github.com/AaryanSinghChauhan09/SigmaOS-tpm) — TPM (Trusted Platform Module) security tools for SigmaOS
