@@ -8,6 +8,7 @@ kind = "cli_tool"
 version = "1.0.0"
 format = "source"
 id = "sigmaos-secureboot"
+language = "shell"
 license = "GPL-3.0-or-later"
 description = "Secure Boot enrolment and EFI binary signing for installed SigmaOS systems"
 
