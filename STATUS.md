@@ -30,6 +30,14 @@
 See `AGENTS.md` — it is the authoritative rule set (build/test gates, no-unsafe, AAA tests,
 GPL-3.0-or-later, SigmaOS identity, no upstream references, fail-fast, secure defaults).
 
+### Debian-Track Readiness (Debian/Mint-style stability)
+
+1. **Shim/MOK model** — Debian Secure Boot uses shim + MOK enrollment;
+   align with that model for the trixie edition rather than Arch-only
+   assumptions.
+2. **Verification** — Secure Boot paths need QEMU/OVMF evidence (or
+   documented hardware gap) before claims are made for the Debian ISO.
+
 <!-- sigmaos-whats-next:begin -->
 
 ## What's next
