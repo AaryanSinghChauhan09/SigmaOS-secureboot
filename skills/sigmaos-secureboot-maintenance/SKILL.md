@@ -21,7 +21,7 @@ Use this skill whenever modifying `SigmaOS-secureboot` code, tests, manifests, o
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
 | **Provides** | "secureboot_management" |
-| **Depends on** | "sigmaos-tpm" |
+| **Depends on** | "SigmaOS-tpm" |
 
 ## 2. Current Status
 
